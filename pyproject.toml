@@ -1,0 +1,18 @@
+[project]
+name = "real-time-lakehouse-pro"
+version = "0.1.0"
+description = "Medallion architecture (Bronze/Silver/Gold) with batch+streaming simultaneously. Full IaC "
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
